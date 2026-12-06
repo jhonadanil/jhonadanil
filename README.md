@@ -11,16 +11,16 @@
   <a href="mailto:danilchukjhonatan@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"></a>
 </p>
 
-<p align="center">
-  <img src="assets/riff-studio.gif" alt="Riff Studio en modo oscuro" width="860">
-</p>
-
 ---
 
 ## 🚀 Proyectos principales
 
 ### 🎸 [Riff Studio](https://github.com/jhonadanil/riff-studio) · [web](https://jhonadanil.github.io/riff-studio/)
 DAW de escritorio enfocado en rock: amplis, pedales y batería integrados, gratis. Hecho con **Tauri 2 (Rust)**, **React + TypeScript** y **Tailwind**.
+
+<p align="center">
+  <img src="assets/riff-studio.gif" alt="Riff Studio en modo oscuro" width="860">
+</p>
 
 ### 🔌 [Riff Rig](https://github.com/jhonadanil/riff-rig-descargas) · beta
 Ampli y pedales de guitarra en un solo plugin **VST3 / CLAP** para Windows: afinador, puerta de ruido, overdrive, distorsión, ampli, pantalla/IR, chorus, delay, reverb y 10 presets. Gratis.
@@ -36,14 +36,14 @@ App web de notas estilo Notion, editor de código, tareas, rutinas, calendario y
 
 ## 🧠 Machine Learning y datos
 
-<p align="center"><img src="assets/ml-panel.png" alt="Gráficas de mis proyectos de ML" width="900"></p>
-
 | Repositorio | Qué contiene |
 | --- | --- |
 | [DL-Notebooks](https://github.com/jhonadanil/DL-Notebooks) | Deep learning: redes neuronales feedforward con MNIST |
 | [Data-Science-Template](https://github.com/jhonadanil/Data-Science-Template) | Regresión (viviendas), clasificación (tumores), clustering y detección de anomalías |
 | [CV-Proyects](https://github.com/jhonadanil/CV-Proyects) | Visión por computador: detección de color y anonimización de caras |
 | [Web-Predict-LAB](https://github.com/jhonadanil/Web-Predict-LAB) | Web para predecir precios de viviendas (FastAPI + React) |
+
+<p align="center"><img src="assets/ml-panel.png" alt="Gráficas de mis proyectos de ML" width="900"></p>
 
 ---
 
