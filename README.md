@@ -1,8 +1,7 @@
 <h1 align="center">Hola, soy Jhonatan 👋</h1>
 
 <p align="center">
-  Desarrollador de IA que está empezando. Me muevo con Python y creo apps de escritorio, webs y proyectos de machine learning.<br>
-  📍 Móstoles, Madrid
+  Desarrollador de IA que está empezando. Me muevo con Python y creo apps de escritorio, webs y proyectos de machine learning.
 </p>
 
 <p align="center">
