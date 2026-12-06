@@ -73,7 +73,7 @@ App web de notas estilo Notion, editor de código, tareas, rutinas, calendario y
 ## ⚙️ Mi entorno
 
 - [powershell-dotfiles](https://github.com/jhonadanil/powershell-dotfiles): terminal con Starship, Catppuccin y Terminal-Icons
-- [dotfiles](https://github.com/jhonadanil/dotfiles): configuración de Alacritty
+- [nvim](https://github.com/jhonadanil/nvim): Neovim con LazyVim y Catppuccin
 
 ---
 
