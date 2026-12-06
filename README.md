@@ -1,68 +1,69 @@
-<h1 align="center">Hola 👋, soy Jhonatan</h1>
+<h1 align="center">Hola, soy Jhonatan 👋</h1>
 
 <p align="center">
-  <img src="https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExN2g4aTNuMWo4NGZwd2VqcXFhcDQ2cG15YWMwYjdpZmpvNm0wbHdjaiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/scZPhLqaVOM1qG4lT9/giphy.gif" width="400"/>
+  Desarrollador de IA que está empezando. Me muevo con Python y creo apps de escritorio, webs y proyectos de machine learning.<br>
+  📍 Móstoles, Madrid
 </p>
 
-<h3 align="center">Machine Learning • Ciencia de Datos • MLOps</h3>
+<p align="center">
+  <a href="https://www.linkedin.com/in/danilchuk-jhonatan/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:danilchukjhonatan@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"></a>
+</p>
 
 ---
 
-## 💻 Sobre mí
+## 🚀 Proyectos principales
 
-- 🤖 Desarrollando proyectos de Machine Learning e IA
-- 🎮 Desarrollando juegos, páginas web y apps
-- 🧩 Próximamente: integrar IA en mis proyectos
-- 🐧 Entusiasta de Linux 
-- 📚 Siempre aprendiendo algo nuevo
+### 🎸 [Riff Studio](https://github.com/jhonadanil/riff-studio) · [web](https://jhonadanil.github.io/riff-studio/)
+DAW de escritorio enfocado en rock: amplis, pedales y batería integrados, gratis. Hecho con **Tauri 2 (Rust)**, **React + TypeScript** y **Tailwind**.
 
----
-
-## 🚀 Enfoque actual
-
-- Ingeniería de ML y DL
-- Ciencia de Datos
-- Desarrollo de juegos
-- Desarrollo web
-- Desarrollo de apps
-- Integración de IA (próximamente)
-
----
-## 🛠️ Tecnologías
-
-**Lenguajes:** &nbsp;
-<img src="https://skillicons.dev/icons?i=python,bash,js,ts,cs,html,css&theme=dark" height="32" />
-
-**Web y escritorio:** &nbsp;
-<img src="https://skillicons.dev/icons?i=react,vite,tailwind,firebase,tauri&theme=dark" height="32" />
-
-**Juegos:** &nbsp;
-<img src="https://skillicons.dev/icons?i=unity,blender&theme=dark" height="32" />
-
-**Data Science y ML:** &nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" height="32" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" height="32" />
-<img src="https://skillicons.dev/icons?i=sklearn,tensorflow,pytorch,opencv&theme=dark" height="32" />
-
-**Herramientas e IA:** &nbsp;
-<img src="https://skillicons.dev/icons?i=git,github,linux,vscode&theme=dark" height="32" />
-<img src="https://cdn.simpleicons.org/claude" height="32" alt="Claude" />
+### 🔌 [Riff Rig](https://github.com/jhonadanil/riff-rig-descargas) · beta
+Ampli y pedales de guitarra en un solo plugin **VST3 / CLAP** para Windows: afinador, puerta de ruido, overdrive, distorsión, ampli, pantalla/IR, chorus, delay, reverb y 10 presets. Gratis.
 
 ---
 
-## 📂 Proyectos destacados
-- 📈 Proyectos de ML y DL
-- 🎮 Juegos
-- 🌐 Páginas web
-- 📱 Apps
+## 🧠 Machine Learning y datos
+
+| Repositorio | Qué contiene |
+| --- | --- |
+| [DL-Notebooks](https://github.com/jhonadanil/DL-Notebooks) | Deep learning: NNs, CNNs, RNNs, GANs, autoencoders y transformadores |
+| [Data-Science-Template](https://github.com/jhonadanil/Data-Science-Template) | Práctica de regresión, clasificación, clustering y detección de anomalías |
+| [CV-Proyects](https://github.com/jhonadanil/CV-Proyects) | Visión por computador: detección de color y anonimización de caras |
+| [Web-Predict-LAB](https://github.com/jhonadanil/Web-Predict-LAB) | Web para predecir precios de viviendas (FastAPI + React) |
 
 ---
 
+## 🛠️ Stack
 
-## 📫 Contacto
+**Base:**
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/danilchuk-jhonatan/)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
 
-[![Gmail](https://img.shields.io/badge/Gmail-danilchukjhonatan%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:danilchukjhonatan@gmail.com)
+**También uso:**
 
-[![Discord](https://img.shields.io/badge/Discord-Jhonatan%236954-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/users/TU_ID)
+![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
+![Tailwind](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+![Tauri](https://img.shields.io/badge/Tauri-24C8D8?style=flat-square&logo=tauri&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=flat-square&logo=powershell&logoColor=white)
+
+---
+
+## ⚙️ Mi entorno
+
+- [powershell-dotfiles](https://github.com/jhonadanil/powershell-dotfiles): terminal con Starship, Catppuccin y Terminal-Icons
+- [dotfiles](https://github.com/jhonadanil/dotfiles): configuración de Alacritty
+
+---
+
+## 🎯 Ahora
+
+- Grabar con cámara y sincronizar el vídeo con la canción en Riff Studio, para covers
+- Después: plugins premium y funciones con IA
