@@ -7,12 +7,12 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/jhonatan-david-guayuan-danilchuk-42a041270/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="https://www.instagram.com/sr.jonathan23/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"></a>
+  <a href="https://www.instagram.com/sr.jhonatan.23/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"></a>
   <a href="mailto:danilchukjhonatan@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"></a>
 </p>
 
 <p align="center">
-  <img src="assets/riff-studio.gif" alt="Riff Studio en modo oscuro" width="760">
+  <img src="assets/riff-studio.gif" alt="Riff Studio en modo oscuro" width="860">
 </p>
 
 ---
@@ -36,10 +36,12 @@ App web de notas estilo Notion, editor de código, tareas, rutinas, calendario y
 
 ## 🧠 Machine Learning y datos
 
+<p align="center"><img src="assets/ml-panel.png" alt="Gráficas de mis proyectos de ML" width="900"></p>
+
 | Repositorio | Qué contiene |
 | --- | --- |
-| [DL-Notebooks](https://github.com/jhonadanil/DL-Notebooks) | Deep learning: NNs, CNNs, RNNs, GANs, autoencoders y transformadores |
-| [Data-Science-Template](https://github.com/jhonadanil/Data-Science-Template) | Práctica de regresión, clasificación, clustering y detección de anomalías |
+| [DL-Notebooks](https://github.com/jhonadanil/DL-Notebooks) | Deep learning: redes neuronales feedforward con MNIST |
+| [Data-Science-Template](https://github.com/jhonadanil/Data-Science-Template) | Regresión (viviendas), clasificación (tumores), clustering y detección de anomalías |
 | [CV-Proyects](https://github.com/jhonadanil/CV-Proyects) | Visión por computador: detección de color y anonimización de caras |
 | [Web-Predict-LAB](https://github.com/jhonadanil/Web-Predict-LAB) | Web para predecir precios de viviendas (FastAPI + React) |
 
