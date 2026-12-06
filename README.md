@@ -7,6 +7,7 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/danilchuk-jhonatan/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://www.instagram.com/sr.jonathan23/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"></a>
   <a href="mailto:danilchukjhonatan@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"></a>
 </p>
 
@@ -17,8 +18,12 @@
 ### 🎸 [Riff Studio](https://github.com/jhonadanil/riff-studio) · [web](https://jhonadanil.github.io/riff-studio/)
 DAW de escritorio enfocado en rock: amplis, pedales y batería integrados, gratis. Hecho con **Tauri 2 (Rust)**, **React + TypeScript** y **Tailwind**.
 
+<p align="center"><img src="assets/riff-studio.png" alt="Riff Studio" width="720"></p>
+
 ### 🔌 [Riff Rig](https://github.com/jhonadanil/riff-rig-descargas) · beta
 Ampli y pedales de guitarra en un solo plugin **VST3 / CLAP** para Windows: afinador, puerta de ruido, overdrive, distorsión, ampli, pantalla/IR, chorus, delay, reverb y 10 presets. Gratis.
+
+<p align="center"><img src="assets/riff-rig.png" alt="Riff Rig" width="560"></p>
 
 ---
 
