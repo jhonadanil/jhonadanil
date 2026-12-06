@@ -27,6 +27,11 @@ Ampli y pedales de guitarra en un solo plugin **VST3 / CLAP** para Windows: afin
 
 <p align="center"><img src="assets/riff-rig.png" alt="Riff Rig" width="560"></p>
 
+### 🍅 [Mewdoro](https://github.com/jhonadanil/Mewdoro) · [mewdoro.web.app](https://mewdoro.web.app)
+App web de notas estilo Notion, editor de código, tareas, rutinas, calendario y Pomodoro. Cuentas en la nube con **Firebase**.
+
+<p align="center"><a href="https://mewdoro.web.app"><img src="assets/mewdoro.png" alt="Mewdoro" width="640"></a></p>
+
 ---
 
 ## 🧠 Machine Learning y datos
