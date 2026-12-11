@@ -18,7 +18,7 @@
 DAW de escritorio enfocado en rock: amplis, pedales y batería integrados, gratis. Hecho con **Tauri 2 (Rust)**, **React + TypeScript** y **Tailwind**.
 
 <p align="center">
-  <img src="assets/riff-studio.gif" alt="Riff Studio en modo oscuro" width="860">
+  <img src="assets/riff-studio.png" alt="Riff Studio con una pista de guitarra, el mezclador y el vídeo de la toma" width="860">
 </p>
 
 ### 🔌 [Riff Rig](https://github.com/jhonadanil/riff-rig-descargas) · beta
@@ -29,7 +29,7 @@ Ampli y pedales de guitarra en un solo plugin **VST3 / CLAP** para Windows: afin
 ### 🍅 [Mewdoro](https://github.com/jhonadanil/Mewdoro) · [mewdoro.web.app](https://mewdoro.web.app)
 App web de notas estilo Notion, editor de código, tareas, rutinas, calendario y Pomodoro. Cuentas en la nube con **Firebase**.
 
-<p align="center"><a href="https://mewdoro.web.app"><img src="assets/mewdoro.png" alt="Mewdoro" width="640"></a></p>
+<p align="center"><a href="https://mewdoro.web.app"><img src="assets/mewdoro.jpg" alt="Mewdoro" width="640"></a></p>
 
 ---
 
