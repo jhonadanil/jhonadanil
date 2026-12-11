@@ -41,7 +41,7 @@ Mi portfolio personal, con mis proyectos y mi CV en español e inglés. Hecho co
 
 | Repositorio | Qué contiene |
 | --- | --- |
-| [DL-Notebooks](https://github.com/jhonadanil/DL-Notebooks) | Deep learning: redes neuronales feedforward con MNIST |
+| [DL-Lab](https://github.com/jhonadanil/DL-Lab) | Deep learning: redes neuronales feedforward con MNIST |
 | [Data-Science-Template](https://github.com/jhonadanil/Data-Science-Template) | Regresión (viviendas), clasificación (tumores), clustering y detección de anomalías |
 | [CV-Proyects](https://github.com/jhonadanil/CV-Proyects) | Visión por computador: detección de color y anonimización de caras |
 | [ML-Lab](https://github.com/jhonadanil/ML-Lab) | Web para predecir precios de viviendas (FastAPI + React) |
