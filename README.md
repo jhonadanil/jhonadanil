@@ -7,6 +7,7 @@
 <p align="center">
   <a href="https://www.instagram.com/jhona.lab/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"></a>
   <a href="https://www.youtube.com/@jhonalab"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"></a>
+  <a href="https://jhonadanil.github.io/portfolio/"><img src="https://img.shields.io/badge/Portfolio-1e1e2e?style=for-the-badge&logo=githubpages&logoColor=cba6f7" alt="Portfolio"></a>
   <a href="mailto:danilchukjhonatan@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"></a>
 </p>
 
@@ -30,6 +31,9 @@ Ampli y pedales de guitarra en un solo plugin **VST3 / CLAP** para Windows: afin
 App web de notas estilo Notion, editor de código, tareas, rutinas, calendario y Pomodoro. Cuentas en la nube con **Firebase**.
 
 <p align="center"><a href="https://mewdoro.web.app"><img src="assets/mewdoro.jpg" alt="Mewdoro" width="640"></a></p>
+
+### 🌐 [Portfolio](https://github.com/jhonadanil/portfolio) · [web](https://jhonadanil.github.io/portfolio/)
+Mi portfolio personal, con mis proyectos y mi CV en español e inglés. Hecho con **HTML, CSS y JavaScript**.
 
 ---
 
